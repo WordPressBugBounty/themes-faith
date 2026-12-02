@@ -6,7 +6,7 @@ if ( ! isset( $content_width ) ) $content_width = 780;
  * Define some constats
  */
 if( ! defined( 'ILOVEWP_VERSION' ) ) {
-	define( 'ILOVEWP_VERSION', '1.3.2' );
+	define( 'ILOVEWP_VERSION', '1.4.0' );
 }
 if( ! defined( 'ILOVEWP_THEME_LITE' ) ) {
 	define( 'ILOVEWP_THEME_LITE', true );
@@ -449,11 +449,11 @@ require_once( get_template_directory() . '/ilovewp-admin/helper-functions.php');
 if(is_admin()){	
 	require_once('ilovewp-admin/ilovewp-theme-settings.php');
 
-	if (current_user_can( 'manage_options' ) ) {
+	if (current_user_can( 'edit_theme_options' ) ) {
 		require_once(get_template_directory() . '/ilovewp-admin/admin-notices/ilovewp-notices.php');
 		require_once(get_template_directory() . '/ilovewp-admin/admin-notices/ilovewp-notice-welcome.php');
-		require_once(get_template_directory() . '/ilovewp-admin/admin-notices/ilovewp-notice-review.php');
 		require_once(get_template_directory() . '/ilovewp-admin/admin-notices/ilovewp-notice-magma.php');
+		require_once(get_template_directory() . '/ilovewp-admin/admin-notices/ilovewp-notice-review.php');
 
 		// Remove theme data from database when theme is deactivated.
 		add_action('switch_theme', 'faith_db_data_remove');

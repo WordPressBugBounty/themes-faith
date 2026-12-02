@@ -20,7 +20,9 @@ class faith_notice_welcome extends faith_notice {
 				return;
 			}
 
-			add_action( 'admin_notices', array( $this, 'welcome_notice_markup' ) ); // Display this notice.
+			if ( current_user_can( 'edit_theme_options' ) ) { // Display this notice.
+				add_action( 'admin_notices', array( $this, 'welcome_notice_markup' ) );
+			}
 		}
 	}
 
@@ -37,6 +39,10 @@ class faith_notice_welcome extends faith_notice {
 
 		$theme_data	 = wp_get_theme();
 
+		if ( ! self::claim_display_slot() ) {
+			return;
+		}
+
 		?>
 		<div id="message" class="notice notice-success ilovewp-notice ilovewp-welcome-notice">
 			<a class="ilovewp-message-close notice-dismiss" href="<?php echo esc_url( $dismiss_url ); ?>"></a>
@@ -50,7 +56,7 @@ class faith_notice_welcome extends faith_notice {
 					<?php
 					echo '<p>';
 						/* translators: %1$s: theme name, %2$s link */
-						printf( __( 'To take advantage of everything that this theme can offer, please take a look at the <a href="%2$s">Get Started with %1$s</a> page.', 'faith' ), esc_html( $theme_data->Name ), esc_url( admin_url( 'themes.php?page=faith-doc' ) ) );
+						echo wp_kses_post( sprintf( __( 'To take advantage of everything that this theme can offer, please take a look at the <a href="%2$s">Get Started with %1$s</a> page.', 'faith' ), esc_html( $theme_data->Name ), esc_url( admin_url( 'themes.php?page=faith-doc' ) ) ) );
 					echo '</p>';
 
 					echo '<p class="notice-buttons"><a href="'. esc_url( admin_url( 'themes.php?page=faith-doc' ) ) .'" class="button button-primary">';

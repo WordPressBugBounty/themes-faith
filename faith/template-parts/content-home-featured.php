@@ -55,7 +55,7 @@
 							<div class="content-wrapper">
 								<?php the_title( sprintf( '<h1 class="hero-title"><a href="%s" rel="bookmark">', esc_url( get_permalink() ) ), '</a></h1>' ); ?>
 								<p class="hero-description"><?php echo wp_kses_post(get_the_excerpt()); ?></p>
-								<span class="hero-button-span"><a href="<?php the_permalink(); ?>" title="<?php the_title_attribute(); ?>" class="hero-button-anchor"><?php _e('Read More','faith'); ?></a></span>
+								<span class="hero-button-span"><a href="<?php the_permalink(); ?>" title="<?php the_title_attribute(); ?>" class="hero-button-anchor"><?php esc_html_e( 'Read More', 'faith' ); ?></a></span>
 							</div><!-- .content-wrapper -->
 						</div><!-- .wrapper -->
 					</div><!-- .ilovewp-hero-wrapper -->

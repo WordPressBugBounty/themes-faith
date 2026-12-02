@@ -2,13 +2,14 @@
 Theme Name: Faith
 Theme URI: https://www.ilovewp.com/themes/faith/
 Description: Faith is a free responsive WordPress theme for churches and other religious organizations, nonprofits, museums, educational organizations, schools, etc. It works well with page builders like Elementor, Beaver Builder, Visual Composer, Brizy, Divi, SiteOrigin, Gutenberg, etc. It works well with the Block Editor and with custom block patterns Up to 10 pages can be featured on the homepage, 5 in the slideshow and 5 below it. 
-Version: 1.3.2
-Requires PHP: 7.0
-Tested up to: 6.7
+Version: 1.4.0
+Requires PHP: 7.4
+Requires at least: 5.6
+Tested up to: 7.1
 Author: ilovewpcom
 Author URI: https://www.ilovewp.com/
 License: GNU General Public License v3 or later
-License URI: http://www.gnu.org/licenses/gpl-3.0.html
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Text Domain: faith
 Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-menu, editor-style, featured-images, full-width-template, theme-options, threaded-comments, translation-ready
 */
@@ -19,7 +20,8 @@ Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-si
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: local("Rubik Regular"),
+  src:
+    local("Rubik Regular"),
     url("fonts/rubik-v18-latin-regular.woff2") format("woff2"),
     /* Chrome 26+, Opera 23+, Firefox 39+ */
       url("fonts/rubik-v18-latin-regular.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
@@ -30,7 +32,8 @@ Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-si
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: local("Rubik Semibold"),
+  src:
+    local("Rubik Semibold"),
     url("fonts/rubik-v18-latin-600.woff2") format("woff2"),
     /* Chrome 26+, Opera 23+, Firefox 39+ */
       url("fonts/rubik-v18-latin-600.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
@@ -41,7 +44,8 @@ Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-si
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: local("Rubik Bold"),
+  src:
+    local("Rubik Bold"),
     url("fonts/rubik-v18-latin-700.woff2") format("woff2"),
     /* Chrome 26+, Opera 23+, Firefox 39+ */
       url("fonts/rubik-v18-latin-700.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
@@ -52,7 +56,8 @@ Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-si
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: local("Rubik Italic"),
+  src:
+    local("Rubik Italic"),
     url("fonts/rubik-v18-latin-italic.woff2") format("woff2"),
     /* Chrome 26+, Opera 23+, Firefox 39+ */
       url("fonts/rubik-v18-latin-italic.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
@@ -63,7 +68,8 @@ Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-si
   font-style: italic;
   font-weight: 600;
   font-display: swap;
-  src: local("Rubik Semibold Italic"),
+  src:
+    local("Rubik Semibold Italic"),
     url("fonts/rubik-v18-latin-600italic.woff2") format("woff2"),
     /* Chrome 26+, Opera 23+, Firefox 39+ */
       url("fonts/rubik-v18-latin-600italic.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
@@ -74,7 +80,8 @@ Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-si
   font-style: italic;
   font-weight: 700;
   font-display: swap;
-  src: local("Rubik Bold Italic"),
+  src:
+    local("Rubik Bold Italic"),
     url("fonts/rubik-v18-latin-700italic.woff2") format("woff2"),
     /* Chrome 26+, Opera 23+, Firefox 39+ */
       url("fonts/rubik-v18-latin-700italic.woff") format("woff"); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
@@ -86,10 +93,11 @@ Tags: education, footer-widgets, one-column, two-columns, left-sidebar, right-si
 
 :root {
   /* Typography */
-  --faith-ff-primary: "Rubik", -apple-system, BlinkMacSystemFont, Arial,
+  --faith-ff-primary:
+    "Rubik", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --faith-ff-accent:
+    "Rubik", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica,
     sans-serif;
-  --faith-ff-accent: "Rubik", -apple-system, BlinkMacSystemFont,
-    "Helvetica Neue", Helvetica, sans-serif;
   /* Colors */
   --faith-background-color: #ffffff;
   --faith-special-background-color: #f2f0e4;
@@ -370,10 +378,18 @@ textarea,
 button {
   font-family: inherit;
   line-height: 1;
-  -webkit-transition: background-color 0.25s ease, border-color 0.25s ease;
-  -moz-transition: background-color 0.25s ease, border-color 0.25s ease;
-  -o-transition: background-color 0.25s ease, border-color 0.25s ease;
-  transition: background-color 0.25s ease, border-color 0.25s ease;
+  -webkit-transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+  -moz-transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+  -o-transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
 }
 
 input,
@@ -648,6 +664,21 @@ textarea.reset {
   clear: both;
   display: block;
   margin: 0 auto 1.75rem;
+}
+
+/* Centered images (block editor and captions): the figure stays as wide as its image,
+   as in WordPress core, so that it can be centered. */
+.post-single figure.aligncenter,
+.post-single .wp-block-image.aligncenter {
+  display: table;
+  margin-inline-start: auto;
+  margin-inline-end: auto;
+}
+
+.post-single figure.aligncenter > figcaption,
+.post-single .wp-block-image.aligncenter > figcaption {
+  caption-side: bottom;
+  display: table-caption;
 }
 
 /*--------------------------------------------------------------
@@ -2415,18 +2446,6 @@ h6 a:focus {
   height: auto;
 }
 
-.post-single .alignright {
-  display: inline;
-  float: right;
-  margin: 0 0 0 20px;
-}
-
-.post-single .alignleft {
-  display: inline;
-  float: left;
-  margin: 0 0 0 20px;
-}
-
 .post-single iframe {
   max-width: 100%;
 }
@@ -2953,19 +2972,6 @@ h6 a:focus {
 }
 
 /* Begin Images */
-.post-single .aligncenter {
-  display: block;
-  margin-inline-start: auto;
-  margin-inline-end: auto;
-}
-.post-single .alignright {
-  margin: 0 0 5px 20px;
-  display: inline;
-}
-.post-single .alignleft {
-  margin: 0 20px 5px 0;
-  display: inline;
-}
 .alignright {
   float: right;
 }
@@ -3356,11 +3362,15 @@ html .ilovewp-slides {
 #submit-contact:active,
 #searchsubmit:active,
 .button:active {
-  -webkit-box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25),
+  -webkit-box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.25),
     0 1px 2px rgba(0, 0, 0, 0.05);
-  -moz-box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25),
+  -moz-box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.25),
     0 1px 2px rgba(0, 0, 0, 0.05);
-  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25), 0 1px 2px rgba(0, 0, 0, 0.05);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.25),
+    0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
 /******************************************

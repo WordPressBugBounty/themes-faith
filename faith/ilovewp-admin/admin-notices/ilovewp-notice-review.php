@@ -22,7 +22,9 @@ class faith_notice_review extends faith_notice {
 		$this_notice_was_dismissed = $this->get_notice_status('review-user-' . $this->current_user_id);
 		
 		if ( !$this_notice_was_dismissed ) {
-			add_action( 'admin_notices', array( $this, 'review_notice_markup' ) ); // Display this notice.
+			if ( current_user_can( 'edit_theme_options' ) ) { // Display this notice.
+				add_action( 'admin_notices', array( $this, 'review_notice_markup' ) );
+			}
 		}
 
 	}
@@ -42,6 +44,10 @@ class faith_notice_review extends faith_notice {
 		$current_user 	= wp_get_current_user();
 
 		if ( ( get_option( 'faith_theme_installed_time' ) > strtotime( '-21 day' ) ) ) {
+			return;
+		}
+
+		if ( ! self::claim_display_slot() ) {
 			return;
 		}
 

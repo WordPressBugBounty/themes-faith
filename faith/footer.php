@@ -9,7 +9,7 @@
 				echo force_balance_tags(wp_kses_post($footer_disclaimer_text, 'faith'));
 			} ?>
 			<p><?php esc_html_e('Copyright &copy;','faith');?> <?php echo date_i18n( __( 'Y', 'faith' ) ); ?> <?php bloginfo('name'); ?>. <?php esc_html_e('All Rights Reserved', 'faith');?>.</p>
-			<p class="copy-ilovewp"><span class="theme-credit"><?php _e( 'Theme by', 'faith' ); ?> <a href="https://www.ilovewp.com/" rel="designer noopener external" target="_blank">ILOVEWP</a></span></p>
+			<p class="copy-ilovewp"><span class="theme-credit"><?php esc_html_e( 'Theme by', 'faith' ); ?> <a href="https://www.ilovewp.com/" rel="designer noopener external" target="_blank">ILOVEWP</a></span></p>
 		</div><!-- .wrapper .wrapper-copy -->
 	
 	</footer><!-- .site-footer -->

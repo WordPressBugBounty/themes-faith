@@ -9,6 +9,27 @@ class faith_notice {
 	public $current_user_id;
 
 	/**
+	 * Whether a theme notice has already been shown on this screen.
+	 *
+	 * @var bool
+	 */
+	protected static $notice_displayed = false;
+
+	/**
+	 * Only one theme notice is shown at a time: the first notice that is due takes the
+	 * slot, and the next one waits until it has been dismissed.
+	 *
+	 * @return bool True when this notice may be shown.
+	 */
+	protected static function claim_display_slot() {
+		if ( self::$notice_displayed ) {
+			return false;
+		}
+		self::$notice_displayed = true;
+		return true;
+	}
+
+	/**
 	 * The constructor.
 	 *
 	 * @param string $name Notice Name.
@@ -66,11 +87,11 @@ class faith_notice {
 		if ( isset( $_GET['faith-hide-notice'] ) && isset( $_GET['_faith_notice_nonce'] ) ) {
 			
 			if ( ! wp_verify_nonce( wp_unslash( $_GET['_faith_notice_nonce'] ), 'faith_hide_notices_nonce' ) ) {
-				wp_die( __( 'Action failed. Please refresh the page and retry.', 'faith' ) );
+				wp_die( esc_html__( 'Action failed. Please refresh the page and retry.', 'faith' ) );
 			}
 
-			if ( ! current_user_can( 'manage_options' ) ) {
-				wp_die( __( 'Cheatin&#8217; huh?', 'faith' ) );
+			if ( ! current_user_can( 'edit_theme_options' ) ) {
+				wp_die( esc_html__( 'You are not allowed to dismiss this notice.', 'faith' ) );
 			}
 
 			if ( $_GET['faith-hide-notice'] ) {

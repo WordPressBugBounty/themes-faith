@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Faith\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-07 20:08+0000\n"
+"POT-Creation-Date: 2026-12-01 08:13+0000\n"
 "POT-Revision-Date: Wed Apr 26 2017 15:57:30 GMT+0200 (W. Europe Daylight "
 "Time)\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -26,7 +26,7 @@ msgstr ""
 "X-Generator: Loco https://localise.biz/"
 
 #. %s theme name
-#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:62
+#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:68
 #, php-format
 msgid "%s Video Guide"
 msgstr ""
@@ -55,11 +55,11 @@ msgstr ""
 msgid "Accent Color"
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notices.php:69
+#: ilovewp-admin/admin-notices/ilovewp-notices.php:90
 msgid "Action failed. Please refresh the page and retry."
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:74
+#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:80
 msgid "Add a Rating for Faith"
 msgstr ""
 
@@ -81,10 +81,6 @@ msgstr ""
 
 #: inc/customizer.php:90
 msgid "Centered"
-msgstr ""
-
-#: ilovewp-admin/admin-notices/ilovewp-notices.php:73
-msgid "Cheatin&#8217; huh?"
 msgstr ""
 
 #: ilovewp-admin/ilovewp-theme-settings.php:114
@@ -127,7 +123,7 @@ msgid "Copyright &copy;"
 msgstr ""
 
 #. %1$s current user display name.
-#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:64
+#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:70
 #, php-format
 msgid ""
 "Dear %1$s! %3$sIf you like using this theme, you’ll love Magma—a fantastic, "
@@ -137,7 +133,7 @@ msgid ""
 msgstr ""
 
 #. %1$s current user display name.
-#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:62
+#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:68
 #, php-format
 msgid ""
 "Dear %1$s! I hope you are happy with everything that the %2$s has to offer. "
@@ -154,7 +150,7 @@ msgstr ""
 msgid "Disclaimer text in footer"
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:75
+#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:81
 msgid "Discover Magma today!"
 msgstr ""
 
@@ -191,12 +187,12 @@ msgid "Edit"
 msgstr ""
 
 #. Name of the theme
-#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:54
-#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:46
+#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:60
+#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:52
 msgid "Faith"
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:56
+#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:62
 msgid "faith"
 msgstr ""
 
@@ -308,7 +304,7 @@ msgid "General Options"
 msgstr ""
 
 #. %s theme name
-#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:58
+#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:64
 #, php-format
 msgid "Get started with %s"
 msgstr ""
@@ -325,7 +321,7 @@ msgstr ""
 msgid "Header Layout"
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:75
+#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:81
 msgid "Hide this notice"
 msgstr ""
 
@@ -393,7 +389,7 @@ msgstr ""
 msgid "Logo for "
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:75
+#: ilovewp-admin/admin-notices/ilovewp-notice-magma.php:81
 msgid "Magma Video Guide"
 msgstr ""
 
@@ -561,7 +557,7 @@ msgstr ""
 msgid "Tags: %1$s"
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:49
+#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:55
 msgid "Thank you for choosing Faith Theme!"
 msgstr ""
 
@@ -588,7 +584,7 @@ msgstr ""
 msgid "Theme Documentation"
 msgstr ""
 
-#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:76
+#: ilovewp-admin/admin-notices/ilovewp-notice-review.php:82
 msgid "Theme Help"
 msgstr ""
 
@@ -629,7 +625,7 @@ msgid ""
 msgstr ""
 
 #. %1$s: theme name, %2$s link
-#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:53
+#: ilovewp-admin/admin-notices/ilovewp-notice-welcome.php:59
 #, php-format
 msgid ""
 "To take advantage of everything that this theme can offer, please take a "
@@ -686,6 +682,10 @@ msgstr ""
 
 #: footer.php:11
 msgid "Y"
+msgstr ""
+
+#: ilovewp-admin/admin-notices/ilovewp-notices.php:94
+msgid "You are not allowed to dismiss this notice."
 msgstr ""
 
 #: functions.php:332

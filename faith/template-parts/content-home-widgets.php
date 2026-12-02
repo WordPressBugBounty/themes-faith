@@ -13,7 +13,7 @@ if ( is_active_sidebar( 'home-col-1' ) || is_active_sidebar( 'home-col-2' ) ) : 
 
 					<?php if ( is_active_sidebar( 'home-col-1' ) ) {
 						dynamic_sidebar( 'home-col-1' );
-					} else { _e('&nbsp;','faith'); } ?>
+					} else { esc_html_e( '&nbsp;', 'faith' ); } ?>
 
 				</div><!-- .ilovewp-column-wrapper -->
 
